@@ -25,4 +25,4 @@
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
 
 ### Links
-🌐 [Portfolio](https://nenonenov.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/neno-nenov-0a6577448/) · 📧 nenovneno214@gmail.com
+🌐 [Portfolio](https://nenonenov.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/neno-nenov-dev/) · 📧 nenovneno214@gmail.com
